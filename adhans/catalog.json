@@ -1,0 +1,526 @@
+{
+ "version": 1,
+ "base": "https://noor-islamic-app.github.io/noor-private-dl/adhans/",
+ "items": [
+  {
+   "id": "madinah_16",
+   "file": "cat_madinah_16.ogg",
+   "name": "أربعة مؤذنين - الحرم المدني — أذان 1",
+   "reciter": "أربعة مؤذنين - الحرم المدني",
+   "dur": 395.4,
+   "bytes": 2233483,
+   "source": "https://archive.org/details/1970-1390",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "sobhi_06",
+   "file": "cat_sobhi_06.ogg",
+   "name": "إسلام صبحي — أذان 1",
+   "reciter": "إسلام صبحي",
+   "dur": 173.1,
+   "bytes": 845122,
+   "source": "https://archive.org/details/a.s.i.s.1",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "sobhi_17",
+   "file": "cat_sobhi_17.ogg",
+   "name": "إسلام صبحي — أذان 2",
+   "reciter": "إسلام صبحي",
+   "dur": 173.1,
+   "bytes": 749862,
+   "source": "https://archive.org/details/a.s.i.s.1",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "madinah_25",
+   "file": "cat_madinah_25.ogg",
+   "name": "الحرم المدني — أذان العصر 1",
+   "reciter": "الحرم المدني",
+   "dur": 254.8,
+   "bytes": 1093546,
+   "source": "https://archive.org/details/BeautifulMadinahAdhanAlAsr15thJan15BySHeikhSurayhi",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "madinah_26",
+   "file": "cat_madinah_26.ogg",
+   "name": "الحرم المدني — أذان العصر 2",
+   "reciter": "الحرم المدني",
+   "dur": 209.9,
+   "bytes": 952415,
+   "source": "https://archive.org/details/MadinahAsrAdhan2913SheikhSurayhi",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "madinah_27",
+   "file": "cat_madinah_27.ogg",
+   "name": "الحرم المدني — أذان 3",
+   "reciter": "الحرم المدني",
+   "dur": 228.3,
+   "bytes": 1040038,
+   "source": "https://archive.org/details/full-madinah.mp3",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "madinah_46",
+   "file": "cat_madinah_46.ogg",
+   "name": "الحرم المدني — أذان الفجر 1",
+   "reciter": "الحرم المدني",
+   "dur": 303.7,
+   "bytes": 1348492,
+   "source": "https://archive.org/details/31813MadinahFajrAdhanSheikhSunbul",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "madinah_47",
+   "file": "cat_madinah_47.ogg",
+   "name": "الحرم المدني — أذان 5",
+   "reciter": "الحرم المدني",
+   "dur": 395.4,
+   "bytes": 1943473,
+   "source": "https://archive.org/details/1970-1390",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "madinah_52",
+   "file": "cat_madinah_52.ogg",
+   "name": "الحرم المدني — أذان 6",
+   "reciter": "الحرم المدني",
+   "dur": 349.2,
+   "bytes": 1596442,
+   "source": "https://archive.org/details/LiveAdhan",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_08",
+   "file": "cat_haram_08.ogg",
+   "name": "الحرم المكي — أذان العصر 1",
+   "reciter": "الحرم المكي",
+   "dur": 199.6,
+   "bytes": 1162645,
+   "source": "https://archive.org/details/AdhanAl-asr5-12-1435",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_09",
+   "file": "cat_haram_09.ogg",
+   "name": "الحرم المكي — أذان العصر 2",
+   "reciter": "الحرم المكي",
+   "dur": 141.0,
+   "bytes": 776321,
+   "source": "https://archive.org/details/AdhanAlAsrofalharamalmakki13-12-1435",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_10",
+   "file": "cat_haram_10.ogg",
+   "name": "الحرم المكي — أذان الظهر 1",
+   "reciter": "الحرم المكي",
+   "dur": 178.2,
+   "bytes": 1014595,
+   "source": "https://archive.org/details/AdhanAl-DhurOfAlharamAlmakki8-12-1435",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_11",
+   "file": "cat_haram_11.ogg",
+   "name": "الحرم المكي — أذان العشاء 1",
+   "reciter": "الحرم المكي",
+   "dur": 225.9,
+   "bytes": 1316379,
+   "source": "https://archive.org/details/AdhanAl-eshaaOfAlharamAlmakki7-12-1435",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_12",
+   "file": "cat_haram_12.ogg",
+   "name": "الحرم المكي — أذان 5",
+   "reciter": "الحرم المكي",
+   "dur": 250.9,
+   "bytes": 1359481,
+   "source": "https://archive.org/details/AlharamAdhan1841436",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_13",
+   "file": "cat_haram_13.ogg",
+   "name": "الحرم المكي — أذان الفجر 1",
+   "reciter": "الحرم المكي",
+   "dur": 292.5,
+   "bytes": 1627791,
+   "source": "https://archive.org/details/AdhanAl-fajrOfAlharamAlmakki8-12-1435",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_14",
+   "file": "cat_haram_14.ogg",
+   "name": "الحرم المكي — أذان 7",
+   "reciter": "الحرم المكي",
+   "dur": 183.2,
+   "bytes": 1030732,
+   "source": "https://archive.org/details/AdhanAlharam",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_19",
+   "file": "cat_haram_19.ogg",
+   "name": "الحرم المكي — أذان العصر 3",
+   "reciter": "الحرم المكي",
+   "dur": 255.5,
+   "bytes": 1184948,
+   "source": "https://archive.org/details/MakkahAsrAdhan26813SheikhHadrawi",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_20",
+   "file": "cat_haram_20.ogg",
+   "name": "الحرم المكي — أذان 9",
+   "reciter": "الحرم المكي",
+   "dur": 203.4,
+   "bytes": 896887,
+   "source": "https://archive.org/details/adhan_201605",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_21",
+   "file": "cat_haram_21.ogg",
+   "name": "الحرم المكي — أذان الفجر 2",
+   "reciter": "الحرم المكي",
+   "dur": 242.6,
+   "bytes": 1101842,
+   "source": "https://archive.org/details/MakkahFajrAdhan6913SheikhAliMullah",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_22",
+   "file": "cat_haram_22.ogg",
+   "name": "الحرم المكي — أذان المغرب 1",
+   "reciter": "الحرم المكي",
+   "dur": 207.9,
+   "bytes": 949765,
+   "source": "https://archive.org/details/2913MakkahMaghribAdhanSheikhKhoja",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_23",
+   "file": "cat_haram_23.ogg",
+   "name": "الحرم المكي — أذان 12",
+   "reciter": "الحرم المكي",
+   "dur": 278.5,
+   "bytes": 1349796,
+   "source": "https://archive.org/details/lawaih-alameen-azan",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_24",
+   "file": "cat_haram_24.ogg",
+   "name": "الحرم المكي — أذان الفجر 3",
+   "reciter": "الحرم المكي",
+   "dur": 333.5,
+   "bytes": 1534976,
+   "source": "https://archive.org/details/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_42",
+   "file": "cat_haram_42.ogg",
+   "name": "الحرم المكي — أذان 14",
+   "reciter": "الحرم المكي",
+   "dur": 224.3,
+   "bytes": 1042596,
+   "source": "https://archive.org/details/3913MakkahDuhurAdhanBySheikhEsamAliKhan",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_43",
+   "file": "cat_haram_43.ogg",
+   "name": "الحرم المكي — أذان 15",
+   "reciter": "الحرم المكي",
+   "dur": 246.4,
+   "bytes": 1157730,
+   "source": "https://archive.org/details/MakkahDuhurAdhanIqamah26thAug2013",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_44",
+   "file": "cat_haram_44.ogg",
+   "name": "الحرم المكي — أذان المغرب 2",
+   "reciter": "الحرم المكي",
+   "dur": 199.8,
+   "bytes": 923068,
+   "source": "https://archive.org/details/July12013MakkahMaghribAdhan",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "haram_45",
+   "file": "cat_haram_45.ogg",
+   "name": "الحرم المكي — أذان 17",
+   "reciter": "الحرم المكي",
+   "dur": 193.8,
+   "bytes": 822638,
+   "source": "https://archive.org/details/DebutAdhanSheikhSalahIdreesFullatah",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "alafasy_01",
+   "file": "cat_alafasy_01.ogg",
+   "name": "العفاسي — أذان الفجر 1",
+   "reciter": "العفاسي",
+   "dur": 224.2,
+   "bytes": 1148552,
+   "source": "https://archive.org/details/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "alafasy_02",
+   "file": "cat_alafasy_02.ogg",
+   "name": "العفاسي — أذان 2",
+   "reciter": "العفاسي",
+   "dur": 163.3,
+   "bytes": 889091,
+   "source": "https://archive.org/details/Athan-AlafasyByDarifton",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "alafasy_03",
+   "file": "cat_alafasy_03.ogg",
+   "name": "العفاسي — أذان الفجر 2",
+   "reciter": "العفاسي",
+   "dur": 209.7,
+   "bytes": 992124,
+   "source": "https://archive.org/details/AdhanFajrAndDuaBySyeikhMisharyRashidAlAfasy",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "alafasy_04",
+   "file": "cat_alafasy_04.ogg",
+   "name": "العفاسي — أذان العشاء 1",
+   "reciter": "العفاسي",
+   "dur": 257.8,
+   "bytes": 966691,
+   "source": "https://archive.org/details/VeryBeautifulAdhaanByMisharyAlAfasy",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "alafasy_05",
+   "file": "cat_alafasy_05.ogg",
+   "name": "العفاسي — أذان العشاء 2",
+   "reciter": "العفاسي",
+   "dur": 182.0,
+   "bytes": 648828,
+   "source": "https://archive.org/details/AdhanMisharyRashid",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "alafasy_16",
+   "file": "cat_alafasy_16.ogg",
+   "name": "العفاسي — أذان الفجر 3",
+   "reciter": "العفاسي",
+   "dur": 224.2,
+   "bytes": 995027,
+   "source": "https://archive.org/details/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "alafasy_49",
+   "file": "cat_alafasy_49.ogg",
+   "name": "العفاسي — أذان العشاء 3",
+   "reciter": "العفاسي",
+   "dur": 275.6,
+   "bytes": 1208293,
+   "source": "https://archive.org/details/AthanAl-fajirMuhammediezanMisharyRashedAlafasy",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "alafasy_51",
+   "file": "cat_alafasy_51.ogg",
+   "name": "العفاسي — أذان 8",
+   "reciter": "العفاسي",
+   "dur": 163.3,
+   "bytes": 778549,
+   "source": "https://archive.org/details/Athan-AlafasyByDarifton",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_28",
+   "file": "cat_muezzin_28.ogg",
+   "name": "مؤذن — أذان 1",
+   "reciter": "مؤذن",
+   "dur": 183.8,
+   "bytes": 475501,
+   "source": "https://archive.org/details/ElMosleh_rocketmail_20130228",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_29",
+   "file": "cat_muezzin_29.ogg",
+   "name": "مؤذن — أذان 2",
+   "reciter": "مؤذن",
+   "dur": 103.7,
+   "bytes": 488875,
+   "source": "https://archive.org/details/HAMDANYDK_YAHOO_20150813_1805",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_30",
+   "file": "cat_muezzin_30.ogg",
+   "name": "مؤذن — أذان 3",
+   "reciter": "مؤذن",
+   "dur": 278.9,
+   "bytes": 865215,
+   "source": "https://archive.org/details/tombde1_hotmail",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_31",
+   "file": "cat_muezzin_31.ogg",
+   "name": "مؤذن — أذان 4",
+   "reciter": "مؤذن",
+   "dur": 240.3,
+   "bytes": 1128747,
+   "source": "https://archive.org/details/21-4_20231106",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_32",
+   "file": "cat_muezzin_32.ogg",
+   "name": "مؤذن — أذان 5",
+   "reciter": "مؤذن",
+   "dur": 107.9,
+   "bytes": 515520,
+   "source": "https://archive.org/details/walid552552_gmail_20170724_0420",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_33",
+   "file": "cat_muezzin_33.ogg",
+   "name": "مؤذن — أذان 6",
+   "reciter": "مؤذن",
+   "dur": 173.0,
+   "bytes": 721431,
+   "source": "https://archive.org/details/3525555555555555555555555555555555746",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_34",
+   "file": "cat_muezzin_34.ogg",
+   "name": "مؤذن — أذان 7",
+   "reciter": "مؤذن",
+   "dur": 167.5,
+   "bytes": 554366,
+   "source": "https://archive.org/details/Adhan_821",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_35",
+   "file": "cat_muezzin_35.ogg",
+   "name": "مؤذن — أذان 8",
+   "reciter": "مؤذن",
+   "dur": 98.1,
+   "bytes": 528181,
+   "source": "https://archive.org/details/abdulmajid-al-suraihi-hayya-ala-salah-adhan-clip",
+   "licence": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "muezzin_36",
+   "file": "cat_muezzin_36.ogg",
+   "name": "مؤذن — أذان 9",
+   "reciter": "مؤذن",
+   "dur": 125.5,
+   "bytes": 470568,
+   "source": "https://archive.org/details/icr-23rd-dec-2022-29th-jummadal-al-awwal-beautiful-jummah-2nd-adhan-by-unknown-caller",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_37",
+   "file": "cat_muezzin_37.ogg",
+   "name": "مؤذن — أذان العشاء 1",
+   "reciter": "مؤذن",
+   "dur": 185.3,
+   "bytes": 670610,
+   "source": "https://archive.org/details/icr-4th-ramadan-15th-april-2021-isha-beautiful-adhan-by-hafiz-shafkat-salam",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_38",
+   "file": "cat_muezzin_38.ogg",
+   "name": "مؤذن — أذان 11",
+   "reciter": "مؤذن",
+   "dur": 115.2,
+   "bytes": 552424,
+   "source": "https://archive.org/details/TheAthanazan",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_39",
+   "file": "cat_muezzin_39.ogg",
+   "name": "مؤذن — أذان الفجر 1",
+   "reciter": "مؤذن",
+   "dur": 147.3,
+   "bytes": 666306,
+   "source": "https://archive.org/details/AzanathanAlFajr",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_40",
+   "file": "cat_muezzin_40.ogg",
+   "name": "مؤذن — أذان 13",
+   "reciter": "مؤذن",
+   "dur": 157.6,
+   "bytes": 776984,
+   "source": "https://archive.org/details/Athan_201409",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_41",
+   "file": "cat_muezzin_41.ogg",
+   "name": "مؤذن — أذان 14",
+   "reciter": "مؤذن",
+   "dur": 133.9,
+   "bytes": 552560,
+   "source": "https://archive.org/details/510-naser-el-qetami-azan-call-to-prayer-1",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_48",
+   "file": "cat_muezzin_48.ogg",
+   "name": "مؤذن — أذان 15",
+   "reciter": "مؤذن",
+   "dur": 215.8,
+   "bytes": 1100882,
+   "source": "https://archive.org/details/mohammed_motawa2001_yahoo_201410",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_53",
+   "file": "cat_muezzin_53.ogg",
+   "name": "مؤذن — أذان العصر 1",
+   "reciter": "مؤذن",
+   "dur": 198.8,
+   "bytes": 950578,
+   "source": "https://archive.org/details/SheikhAbdullahBasnawiAsrAdhan",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_54",
+   "file": "cat_muezzin_54.ogg",
+   "name": "مؤذن — أذان 17",
+   "reciter": "مؤذن",
+   "dur": 207.1,
+   "bytes": 949342,
+   "source": "https://archive.org/details/adhanABDULBASIT",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  },
+  {
+   "id": "muezzin_55",
+   "file": "cat_muezzin_55.ogg",
+   "name": "مؤذن — أذان 18",
+   "reciter": "مؤذن",
+   "dur": 290.1,
+   "bytes": 1409183,
+   "source": "https://archive.org/details/SheikhFarooqHadhrawi24thJuly10FajerAdhan",
+   "licence": "NO LICENCE STATED ON ITEM PAGE"
+  }
+ ]
+}
