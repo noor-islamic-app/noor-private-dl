@@ -9,10 +9,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Create or update the release with the private build
+      - name: Publish the current private build
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release view v20-private --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
-            && gh release upload v20-private noor-v20-install-private.apk noor-v20-install-private.zip --clobber --repo "$GITHUB_REPOSITORY" \
-            || gh release create v20-private noor-v20-install-private.apk noor-v20-install-private.zip --title "Noor v20 private" --notes "نسخة خاصة: كتالوج الأذانات لاحقًا، شاشة أذان مُصلحة" --repo "$GITHUB_REPOSITORY"
+          set -euo pipefail
+          APK=$(ls -1 noor-v*-private.apk | sed -E 's/^noor-v([0-9]+)-private\.apk$/\1 &/' | sort -n | tail -1 | cut -d' ' -f2)
+          if [ -z "${APK:-}" ]; then echo "no noor-v*-private.apk in repo root"; exit 1; fi
+          ZIP="${APK%.apk}.zip"
+          NUM=$(echo "$APK" | sed -E 's/^noor-v([0-9]+)-private\.apk$/\1/')
+          TAG="v${NUM}-private"
+          echo "publishing $APK as $TAG"
+          FILES="$APK"
+          [ -f "$ZIP" ] && FILES="$FILES $ZIP"
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" $FILES --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$TAG" $FILES --title "Noor v${NUM} private" \
+              --notes "نسخة خاصة: كتالوج الأذانات (أصوات مشهورة) داخل التطبيق، إصلاح صوت الأذكار، شاشة الأذان بملء الشاشة، الدعاء والصلاة على النبي بعد الأذان." \
+              --repo "$GITHUB_REPOSITORY"
+          fi
