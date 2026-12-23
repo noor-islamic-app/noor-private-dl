@@ -1,48 +1,8 @@
 {
  "version": 2,
  "base": "",
- "note": "الملفات تُقرأ من مصدرها على archive.org مباشرة، ولا نسخة مستضافة عندنا",
+ "note": "Twenty adhans ship inside the app (bundled); the rest download from archive.org originals.",
  "items": [
-  {
-   "id": "madinah_16",
-   "name": "أربعة مؤذنين - الحرم المدني — أذان 1",
-   "reciter": "أربعة مؤذنين - الحرم المدني",
-   "dur": 395.4,
-   "bytes": 12652598,
-   "url": "https://archive.org/download/1970-1390/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%AC%D9%85%D9%8A%D9%84%20%D9%84%D9%804%D9%85%D8%A4%D8%B0%D9%86%D9%8A%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%A2%D8%B0%D9%86%20%D9%84%D9%804%D9%88%D8%A7%D9%84%D9%85%D9%83%D8%A8%D8%B1%D9%8A%D8%A9%20%D9%85%D9%86%D8%B0%20%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86%20%D8%B9%D8%A7%D9%85%D8%A7%D9%8B%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%201390%D9%87%D9%80%201970%D9%87%D9%80%20%28256%20kbps%29.mp3",
-   "source": "https://archive.org/details/1970-1390",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "sobhi_06",
-   "name": "إسلام صبحي — أذان 1",
-   "reciter": "إسلام صبحي",
-   "dur": 173.1,
-   "bytes": 3421273,
-   "url": "https://archive.org/download/a.s.i.s.1/Adhan_Sheikh-Islam-Sobhi.mp3",
-   "source": "https://archive.org/details/a.s.i.s.1",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "sobhi_17",
-   "name": "إسلام صبحي — أذان 2",
-   "reciter": "إسلام صبحي",
-   "dur": 173.1,
-   "bytes": 3421273,
-   "url": "https://archive.org/download/a.s.i.s.1/Adhan_Sheikh-Islam-Sobhi.mp3",
-   "source": "https://archive.org/details/a.s.i.s.1",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "madinah_27",
-   "name": "الحرم المدني — أذان 3",
-   "reciter": "الحرم المدني",
-   "dur": 228.3,
-   "bytes": 5479582,
-   "url": "https://archive.org/download/full-madinah.mp3/full-madinah.mp3.mp3",
-   "source": "https://archive.org/details/full-madinah.mp3",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
   {
    "id": "madinah_47",
    "name": "الحرم المدني — أذان 5",
@@ -51,36 +11,6 @@
    "bytes": 12652598,
    "url": "https://archive.org/download/1970-1390/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%AC%D9%85%D9%8A%D9%84%20%D9%84%D9%804%D9%85%D8%A4%D8%B0%D9%86%D9%8A%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%A2%D8%B0%D9%86%20%D9%84%D9%804%D9%88%D8%A7%D9%84%D9%85%D9%83%D8%A8%D8%B1%D9%8A%D8%A9%20%D9%85%D9%86%D8%B0%20%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86%20%D8%B9%D8%A7%D9%85%D8%A7%D9%8B%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%201390%D9%87%D9%80%201970%D9%87%D9%80%20%28256%20kbps%29.mp3",
    "source": "https://archive.org/details/1970-1390",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "madinah_52",
-   "name": "الحرم المدني — أذان 6",
-   "reciter": "الحرم المدني",
-   "dur": 349.2,
-   "bytes": 3639296,
-   "url": "https://archive.org/download/LiveAdhan/Sheikh%20Esam%20Bin%20Ali%20Khan.mp3",
-   "source": "https://archive.org/details/LiveAdhan",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "madinah_25",
-   "name": "الحرم المدني — أذان العصر 1",
-   "reciter": "الحرم المدني",
-   "dur": 254.8,
-   "bytes": 10199822,
-   "url": "https://archive.org/download/BeautifulMadinahAdhanAlAsr15thJan15BySHeikhSurayhi/Beautiful%20Madinah%20Adhan%20Al-Asr%2015th%20Jan%20%2715%20by%20SHeikh%20Surayhi.mp3",
-   "source": "https://archive.org/details/BeautifulMadinahAdhanAlAsr15thJan15BySHeikhSurayhi",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "madinah_26",
-   "name": "الحرم المدني — أذان العصر 2",
-   "reciter": "الحرم المدني",
-   "dur": 209.9,
-   "bytes": 2519386,
-   "url": "https://archive.org/download/MadinahAsrAdhan2913SheikhSurayhi/Madinah%20Asr%20Adhan%202-9-13%20Sheikh%20Surayhi.mp3",
-   "source": "https://archive.org/details/MadinahAsrAdhan2913SheikhSurayhi",
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   },
   {
@@ -174,36 +104,6 @@
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   },
   {
-   "id": "haram_11",
-   "name": "الحرم المكي — أذان العشاء 1",
-   "reciter": "الحرم المكي",
-   "dur": 225.9,
-   "bytes": 3614511,
-   "url": "https://archive.org/download/AdhanAl-eshaaOfAlharamAlmakki7-12-1435/AdhanAlisha7121435.mp3",
-   "source": "https://archive.org/details/AdhanAl-eshaaOfAlharamAlmakki7-12-1435",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "haram_08",
-   "name": "الحرم المكي — أذان العصر 1",
-   "reciter": "الحرم المكي",
-   "dur": 199.6,
-   "bytes": 3193208,
-   "url": "https://archive.org/download/AdhanAl-asr5-12-1435/AdhanAlasr5121435.mp3",
-   "source": "https://archive.org/details/AdhanAl-asr5-12-1435",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "haram_09",
-   "name": "الحرم المكي — أذان العصر 2",
-   "reciter": "الحرم المكي",
-   "dur": 141.0,
-   "bytes": 2255308,
-   "url": "https://archive.org/download/AdhanAlAsrofalharamalmakki13-12-1435/AdhanAlAsr13121435.mp3",
-   "source": "https://archive.org/details/AdhanAlAsrofalharamalmakki13-12-1435",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
    "id": "haram_19",
    "name": "الحرم المكي — أذان العصر 3",
    "reciter": "الحرم المكي",
@@ -211,26 +111,6 @@
    "bytes": 4088509,
    "url": "https://archive.org/download/MakkahAsrAdhan26813SheikhHadrawi/Makkah%20Asr%20Adhan%2026-8-13%20Sheikh%20Hadrawi.mp3",
    "source": "https://archive.org/details/MakkahAsrAdhan26813SheikhHadrawi",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "haram_13",
-   "name": "الحرم المكي — أذان الفجر 1",
-   "reciter": "الحرم المكي",
-   "dur": 292.5,
-   "bytes": 4679471,
-   "url": "https://archive.org/download/AdhanAl-fajrOfAlharamAlmakki8-12-1435/AdhanAlfajr8121435.mp3",
-   "source": "https://archive.org/details/AdhanAl-fajrOfAlharamAlmakki8-12-1435",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "haram_21",
-   "name": "الحرم المكي — أذان الفجر 2",
-   "reciter": "الحرم المكي",
-   "dur": 242.6,
-   "bytes": 2911537,
-   "url": "https://archive.org/download/MakkahFajrAdhan6913SheikhAliMullah/Makkah%20Fajr%20Adhan%206-9-13%20Sheikh%20Ali%20Mullah.mp3",
-   "source": "https://archive.org/details/MakkahFajrAdhan6913SheikhAliMullah",
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   },
   {
@@ -264,16 +144,6 @@
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   },
   {
-   "id": "alafasy_02",
-   "name": "العفاسي — أذان 2",
-   "reciter": "العفاسي",
-   "dur": 163.3,
-   "bytes": 2616508,
-   "url": "https://archive.org/download/Athan-AlafasyByDarifton/Athan-Alafasy1431.mp3",
-   "source": "https://archive.org/details/Athan-AlafasyByDarifton",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
    "id": "alafasy_51",
    "name": "العفاسي — أذان 8",
    "reciter": "العفاسي",
@@ -294,16 +164,6 @@
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   },
   {
-   "id": "alafasy_05",
-   "name": "العفاسي — أذان العشاء 2",
-   "reciter": "العفاسي",
-   "dur": 182.0,
-   "bytes": 1519057,
-   "url": "https://archive.org/download/AdhanMisharyRashid/Adhan%20Mishary%20Rashid.mp3",
-   "source": "https://archive.org/details/AdhanMisharyRashid",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
    "id": "alafasy_49",
    "name": "العفاسي — أذان العشاء 3",
    "reciter": "العفاسي",
@@ -314,26 +174,6 @@
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   },
   {
-   "id": "alafasy_01",
-   "name": "العفاسي — أذان الفجر 1",
-   "reciter": "العفاسي",
-   "dur": 224.2,
-   "bytes": 3588014,
-   "url": "https://archive.org/download/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1/Adhan%20%28Call%20to%20prayer%29%20_%20Mishary%20Rashid%20Alafasy%20_%20Fajr%20_%20Maqam%20Hijaz%20%E1%B4%B4%E1%B4%B0%20%28320%20kbps%29%20%281%29.mp3",
-   "source": "https://archive.org/details/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "alafasy_03",
-   "name": "العفاسي — أذان الفجر 2",
-   "reciter": "العفاسي",
-   "dur": 209.7,
-   "bytes": 3356112,
-   "url": "https://archive.org/download/AdhanFajrAndDuaBySyeikhMisharyRashidAlAfasy/Adhan%20Fajr%20and%20dua%20by%20Syeikh%20Mishary%20Rashid%20Al%20Afasy.mp3",
-   "source": "https://archive.org/details/AdhanFajrAndDuaBySyeikhMisharyRashidAlAfasy",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
    "id": "alafasy_16",
    "name": "العفاسي — أذان الفجر 3",
    "reciter": "العفاسي",
@@ -341,16 +181,6 @@
    "bytes": 3588014,
    "url": "https://archive.org/download/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1/Adhan%20%28Call%20to%20prayer%29%20_%20Mishary%20Rashid%20Alafasy%20_%20Fajr%20_%20Maqam%20Hijaz%20%E1%B4%B4%E1%B4%B0%20%28320%20kbps%29%20%281%29.mp3",
    "source": "https://archive.org/details/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "muezzin_28",
-   "name": "مؤذن — أذان 1",
-   "reciter": "مؤذن",
-   "dur": 183.8,
-   "bytes": 735215,
-   "url": "https://archive.org/download/ElMosleh_rocketmail_20130228/%25D8%25A3%25D8%25B0%25D8%25A7%25D9%2586%20%25D8%25A8%25D8%25AD%25D8%25B1%20%25D8%25A7%25D9%2584%25D8%25B9%25D9%2584%25D9%2588%25D9%2585.mp3",
-   "source": "https://archive.org/details/ElMosleh_rocketmail_20130228",
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   },
   {
@@ -371,16 +201,6 @@
    "bytes": 3156159,
    "url": "https://archive.org/download/Athan_201409/Athan.mp3",
    "source": "https://archive.org/details/Athan_201409",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "muezzin_41",
-   "name": "مؤذن — أذان 14",
-   "reciter": "مؤذن",
-   "dur": 133.9,
-   "bytes": 536558,
-   "url": "https://archive.org/download/510-naser-el-qetami-azan-call-to-prayer-1/510_NaserElQetami_Azan_Call_To_Prayer%5B1%5D.mp3",
-   "source": "https://archive.org/details/510-naser-el-qetami-azan-call-to-prayer-1",
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   },
   {
@@ -434,16 +254,6 @@
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   },
   {
-   "id": "muezzin_31",
-   "name": "مؤذن — أذان 4",
-   "reciter": "مؤذن",
-   "dur": 240.3,
-   "bytes": 3836055,
-   "url": "https://archive.org/download/21-4_20231106/%D8%B5%D9%88%D8%AA%D9%8A%20%D8%A3%D8%B0%D8%A7%D9%86%20%D9%85%D9%84%D8%A7%2021-4.mp3",
-   "source": "https://archive.org/details/21-4_20231106",
-   "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
    "id": "muezzin_32",
    "name": "مؤذن — أذان 5",
    "reciter": "مؤذن",
@@ -462,16 +272,6 @@
    "url": "https://archive.org/download/3525555555555555555555555555555555746/.%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%20-%20%D8%A7%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B3%D8%B1%D8%A7%D8%AC%20%D9%85%D8%B9%D8%B1%D9%88%D9%81%20-%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87%20-%2017%20%D9%85%D8%AD%D8%B1%D9%85%201437%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85%20%D8%A7%D9%84%D9%85%D9%83%D9%8A.mp3",
    "source": "https://archive.org/details/3525555555555555555555555555555555746",
    "licence": "NO LICENCE STATED ON ITEM PAGE"
-  },
-  {
-   "id": "muezzin_35",
-   "name": "مؤذن — أذان 8",
-   "reciter": "مؤذن",
-   "dur": 98.1,
-   "bytes": 1616895,
-   "url": "https://archive.org/download/abdulmajid-al-suraihi-hayya-ala-salah-adhan-clip/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%AC%D9%8A%D8%AF_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%AD%D9%8A_%D8%AD%D9%8A_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9_%D9%85%D9%82%D8%B7%D8%B9_%D8%A3%D8%B0%D8%A7%D9%86_%D8%B1%D8%A7%D8%A6%D8%B9.mp3",
-   "source": "https://archive.org/details/abdulmajid-al-suraihi-hayya-ala-salah-adhan-clip",
-   "licence": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   {
    "id": "muezzin_53",
@@ -493,5 +293,27 @@
    "source": "https://archive.org/details/AzanathanAlFajr",
    "licence": "NO LICENCE STATED ON ITEM PAGE"
   }
+ ],
+ "bundled": [
+  "alafasy_01",
+  "alafasy_02",
+  "alafasy_03",
+  "alafasy_05",
+  "haram_08",
+  "haram_09",
+  "haram_11",
+  "haram_13",
+  "haram_21",
+  "madinah_16",
+  "madinah_25",
+  "madinah_26",
+  "madinah_27",
+  "madinah_52",
+  "muezzin_28",
+  "muezzin_31",
+  "muezzin_35",
+  "muezzin_41",
+  "sobhi_06",
+  "sobhi_17"
  ]
 }
