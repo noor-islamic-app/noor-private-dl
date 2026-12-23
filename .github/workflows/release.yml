@@ -1,0 +1,18 @@
+name: publish-release
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create or update the release with the private build
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view v20-private --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
+            && gh release upload v20-private noor-v20-install-private.apk noor-v20-install-private.zip --clobber --repo "$GITHUB_REPOSITORY" \
+            || gh release create v20-private noor-v20-install-private.apk noor-v20-install-private.zip --title "Noor v20 private" --notes "نسخة خاصة: كتالوج الأذانات لاحقًا، شاشة أذان مُصلحة" --repo "$GITHUB_REPOSITORY"
