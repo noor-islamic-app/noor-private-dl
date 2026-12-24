@@ -26,6 +26,6 @@ jobs:
             gh release upload "$TAG" $FILES --clobber --repo "$GITHUB_REPOSITORY"
           else
             gh release create "$TAG" $FILES --title "Noor v${NUM} private" \
-              --notes "نسخة خاصة: كتالوج الأذانات (أصوات مشهورة) داخل التطبيق، إصلاح صوت الأذكار، شاشة الأذان بملء الشاشة، الدعاء والصلاة على النبي بعد الأذان." \
+              --notes "نسخة نور الخاصة — آخر بناء (v${NUM})." \
               --repo "$GITHUB_REPOSITORY"
           fi
