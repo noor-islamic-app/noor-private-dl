@@ -9,6 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Reassemble a split APK
+        run: |
+          set -euo pipefail
+          if [ -d apk-parts ] && [ -f apk-parts/name.txt ]; then
+            NAME=$(cat apk-parts/name.txt)
+            cat apk-parts/"$NAME".part-* > "$NAME"
+            echo "reassembled $NAME ($(stat -c%s "$NAME") bytes)"
+            sha256sum "$NAME"
+          fi
       - name: Publish the current private build
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
