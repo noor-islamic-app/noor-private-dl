@@ -1,34 +1,33 @@
-name: publish-lib
+name: publish-parts
 on:
   push:
     branches: [main]
 permissions:
   contents: write
 jobs:
-  lib:
+  parts:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Reassemble
-        run: |
-          set -euo pipefail
-          if [ -d lib-parts ] && [ -f lib-parts/name.txt ]; then
-            NAME=$(cat lib-parts/name.txt)
-            cat lib-parts/"$NAME".part-* > "$NAME"
-            stat -c%s "$NAME"
-            sha256sum "$NAME"
-          else
-            echo "no lib-parts"; exit 1
-          fi
-      - name: Publish
+      - name: Publish every parts folder
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          NAME=$(cat lib-parts/name.txt)
-          TAG="lib-20261228"
-          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release upload "$TAG" "$NAME" --clobber --repo "$GITHUB_REPOSITORY"
-          else
-            gh release create "$TAG" "$NAME" --title "$TAG" --notes "lib-20261228" --repo "$GITHUB_REPOSITORY"
-          fi
+          shopt -s nullglob
+          for d in lib-parts/ rel-parts/*/; do
+            [ -f "${d}name.txt" ] || continue
+            NAME=$(cat "${d}name.txt")
+            TAG=$(basename "$d")
+            if [ "$TAG" = "lib-parts" ]; then TAG="lib-20261228"; fi
+            cat "${d}${NAME}".part-* > "$NAME"
+            echo "== $TAG / $NAME"
+            stat -c%s "$NAME"
+            sha256sum "$NAME"
+            if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+              gh release upload "$TAG" "$NAME" --clobber --repo "$GITHUB_REPOSITORY"
+            else
+              gh release create "$TAG" "$NAME" --title "$TAG" --notes "$TAG" --repo "$GITHUB_REPOSITORY"
+            fi
+            rm -f "$NAME"
+          done
